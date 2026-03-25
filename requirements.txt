@@ -1,0 +1,4 @@
+streamlit
+duffel_api
+requests
+pandas
